@@ -24,10 +24,10 @@ def seed_user():
             print(f"User created: {email} / {password}")
         else:
             print(f"User already exists: {email}")
-            # Optional: Update password if user exists to be sure
-            # user.hashed_password = security.get_password_hash(password)
-            # db.commit()
-            # print("Password updated.")
+            # Force update password to ensure it matches Admin@123
+            user.hashed_password = security.get_password_hash(password)
+            db.commit()
+            print("Password updated/reset to Admin@123.")
     except Exception as e:
         print(f"Error: {e}")
         import traceback
