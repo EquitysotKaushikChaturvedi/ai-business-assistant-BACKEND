@@ -4,6 +4,7 @@ sqlalchemy
 python-jose[cryptography]
 passlib[bcrypt]
 argon2-cffi
+websockets
 httpx
 python-dotenv
 psycopg2-binary
