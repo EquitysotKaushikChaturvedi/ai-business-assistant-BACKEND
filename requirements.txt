@@ -3,6 +3,7 @@ uvicorn
 sqlalchemy
 python-jose[cryptography]
 passlib[bcrypt]
+argon2-cffi
 httpx
 python-dotenv
 psycopg2-binary
